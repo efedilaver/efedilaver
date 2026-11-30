@@ -8,7 +8,7 @@ Borsa İstanbul ve Türkiye ekonomisi üzerine, farklı veri kaynaklarını bir 
 İş Yatırım, KAP ve Borsa İstanbul verisinden *point-in-time* bir veri seti kurularak yedi faktör ailesinde 43 metrik hesaplanmış ve model 10 yıllık bir dönemde sınanmıştır. Değer ve düşük volatilite sinyallerinin sonraki ay getirisini anlamlı biçimde öngördüğü bulunmuştur.
 
 **[Türkiye Makro Nowcast Laboratuvarı](https://github.com/efedilaver/turkey-macro-nowcasting-lab)**
-Enflasyon, sanayi üretimi ve perakende satışları resmi açıklamadan önce tahmin eden, yapay zekâ ajanlarıyla yürütülen bir araştırma sistemidir. Ay içi fiyat göstergelerini kullanan BVAR ve köprü regresyonu modelleri TÜFE tahmin hatasını yaklaşık yarıya indirmiştir.
+Enflasyon, sanayi üretimi ve perakende satışları resmi açıklamadan önce tahmin eden, yapay zekâ ajanlarıyla yürütülen bir araştırma sistemidir. Önceden kaydedilen saklama dönemi testinde basit köprü regresyonu kıyas modelini geçmiş, geliştirme döneminde güçlü görünen BVAR modeli ise tutmamıştır.
 
 **[Türkiye Uydu Sinyalleri](https://github.com/efedilaver/turkey-satellite-signals)**
 Sentinel, Landsat, ERA5-Land ve EPİAŞ verisinden öncü gösterge üreten bir veri hattıdır. Kar miktarından hidroelektrik üretimine ve elektrik fiyatına uzanan bir zincir kurulmuş, döviz pozisyonundan türetilen bir sinyalin finansal rapor öncesi hisse getirisini öngördüğü bulunmuştur.
