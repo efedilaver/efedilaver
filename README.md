@@ -14,7 +14,7 @@ Enflasyon, sanayi üretimi ve perakende satışları resmi açıklamadan önce t
 Sentinel, Landsat, ERA5-Land ve EPİAŞ verisinden öncü gösterge üreten bir veri hattıdır. Kar miktarından hidroelektrik üretimine ve elektrik fiyatına uzanan bir zincir kurulmuş, döviz pozisyonundan türetilen bir sinyal ise kur maruziyetinden ayrılamadığı için bulgu değil, ileride sınanacak aday olarak kaydedilmiştir.
 
 **[BIST100 Momentum Stratejisi](https://github.com/efedilaver/bist100-momentum-strategy)**
-Altı aylık momentuma dayalı, üç farklı yöntemle ağırlıklandırılan bir portföy stratejisidir. Ters volatilite ağırlıklı portföy yıllık %50,3 bileşik getiri sağlamış ve 1.000 rastgele portföyün %98,9'unu geride bırakmıştır.
+İlk projemdir: altı aylık momentuma dayalı, üç farklı yöntemle ağırlıklandırılan bir portföy stratejisi. Nominal TL'de ve işlem maliyeti öncesinde endeksi geçmiştir; ancak sonuç iyimserdir. Bu eksikler sonraki çok faktörlü modelde giderildiğinde momentum sinyali getiriyi öngörmemiştir.
 
 #### Araçlar
 
